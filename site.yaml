@@ -120,6 +120,10 @@ publications:
     slides: presentations/thesis/phd_defense.html
   conferences:
     2026:
+    - title: "Extracting Bounded-Degree Expanders from Dense Irregular Hosts with Near-Uniform Sampling"
+      status: To Appear
+      authors:
+        - antonio-cruciani
 
     - title: "How Bitcoin Forms Its Network: Peer-Table Sampling and Structural Properties"
       venue: SSS 2026
