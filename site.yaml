@@ -124,6 +124,9 @@ publications:
       status: To Appear
       authors:
         - antonio-cruciani
+      links:
+        - label: arXiv
+          url: https://arxiv.org/abs/2612.10999
 
     - title: "How Bitcoin Forms Its Network: Peer-Table Sampling and Structural Properties"
       venue: SSS 2026
